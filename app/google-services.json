@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "138276252943",
+    "project_id": "fir-chat-91664",
+    "storage_bucket": "fir-chat-91664.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138276252943:android:2dcd44f0baba5aba68e27a",
+        "android_client_info": {
+          "package_name": "com.bagusrizki.firebasechat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "138276252943-rq89psjc0g39g6lq4o0rb27ftqfsvtll.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bagusrizki.firebasechat",
+            "certificate_hash": "4764f41b3ad243fa5398e140294c08f588293663"
+          }
+        },
+        {
+          "client_id": "138276252943-a07fva8fecus2u2udbegal7nuhd0p1cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4c7Q9xnB3Vh_07sbjWUn9oj1PYVRiXJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "138276252943-a07fva8fecus2u2udbegal7nuhd0p1cp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138276252943:android:ddab12682ba9c4d668e27a",
+        "android_client_info": {
+          "package_name": "id.co.tigabersama.tchat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "138276252943-a07fva8fecus2u2udbegal7nuhd0p1cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4c7Q9xnB3Vh_07sbjWUn9oj1PYVRiXJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "138276252943-a07fva8fecus2u2udbegal7nuhd0p1cp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
